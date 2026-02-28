@@ -29,6 +29,3 @@ Features
 - HTML5
 - CSS3 (Flexbox + Media Queries)
 - JavaScript (DOM Manipulation)
-
-
-## 📂 Project Structure
